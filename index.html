@@ -3,114 +3,255 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akash | Portfolio</title>
+    <title>Akash V | Data Analyst &amp; AI Science Portfolio</title>
+    <meta name="description" content="Portfolio of Akash V — B.Tech AI & Data Science student specializing in Python, SQL, Power BI, Machine Learning, and Generative AI workflows. Open to Data Analyst & AI Internships.">
+    <meta property="og:title" content="Akash V | Data Analyst & AI Engineering Portfolio">
+    <meta property="og:description" content="Explore 10+ Data Analysis, Machine Learning, and Generative AI projects by Akash V — featuring live demos, SQL/Power BI dashboards, and RAG pipelines.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1120'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='32' fill='%2338bdf8'%3EA.%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="style.css">
     <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Reading Progress Bar -->
+    <div class="scroll-progress-track" aria-hidden="true">
+        <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
 
     <!-- Navigation Header -->
-    <header>
-        <nav>
+    <header id="site-header">
+        <nav aria-label="Primary Navigation">
             <a href="#home" class="logo">Akash<span>.</span></a>
-            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation" aria-expanded="false" aria-controls="nav-links">
                 <i class="fa-solid fa-bars"></i>
             </button>
             <ul class="nav-links" id="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#achievements">Achievements</a></li>
-                <li><a href="#resume">Resume</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#credentials" class="nav-link">Credentials</a></li>
+                <li><a href="#resume" class="nav-link">Resume</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Hire / Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
+    <main id="main-content">
         <!-- Hero Section -->
         <section id="home" class="hero">
             <div class="hero-content">
-                <h1>Hi, I'm <span>Akash</span></h1>
-                <h2>AI & Data Science Student</h2>
-                <h3>Aspiring Data Analyst</h3>
+                <div class="availability-badge">
+                    <span class="pulse-dot" aria-hidden="true"></span>
+                    Open to Data Analyst &amp; AI Internships &middot; Chennai / Remote
+                </div>
+
+                <h1>Hi, I'm <span>Akash V</span></h1>
+                <h2>AI &amp; Data Science Undergraduate</h2>
+                <h3>Turning Raw Data into Clear Decisions &amp; Practical AI</h3>
 
                 <p>
-                    Passionate about solving real-world problems using
-                    <strong>Python, SQL, Data Analytics, and Artificial Intelligence.</strong>
+                    I'm a 2nd-year B.Tech AI &amp; Data Science student who loves finding the human story hidden inside messy spreadsheets and databases—building clean analytics pipelines with <strong>Python, SQL, and Power BI</strong> alongside interactive <strong>ML &amp; Gemini AI</strong> tools.
                 </p>
 
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View Projects</a>
-                    <button onclick="openResumeModal()" class="btn btn-secondary"><i class="fa-solid fa-eye"></i> View Resume</button>
-                    <a href="resume.pdf" download="Akash_Resume.pdf" class="btn btn-outline"><i class="fa-solid fa-download"></i> Download</a>
+                    <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-folder-open"></i> Explore Projects</a>
+                    <button type="button" onclick="openResumeModal()" class="btn btn-secondary"><i class="fa-solid fa-eye"></i> Preview Resume</button>
+                    <a href="resume.pdf" download="Akash_V_Resume.pdf" class="btn btn-outline"><i class="fa-solid fa-download"></i> Download CV</a>
                 </div>
 
-                <div class="social-links">
-                    <a href="https://github.com/akakash2597-bit" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/ak-akash-085b513a1" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-                    <a href="mailto:akakash2597@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                <div class="hero-connect-row">
+                    <div class="social-links">
+                        <a href="https://github.com/akakash2597-bit" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/ak-akash-085b513a1" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="mailto:akakash2597@gmail.com" aria-label="Send Email" title="Email Akash"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                    <button type="button" class="copy-email-pill" id="copyEmailHero" data-email="akakash2597@gmail.com" title="Copy email address">
+                        <i class="fa-regular fa-copy"></i>
+                        <span>akakash2597@gmail.com</span>
+                    </button>
                 </div>
             </div>
 
             <div class="hero-image">
-                <img src="profile.jpeg" alt="Portrait of Akash">
+                <div class="portrait-ring">
+                    <img src="profile.jpeg" alt="Portrait of Akash V" fetchpriority="high">
+                </div>
+                <div class="portrait-caption">
+                    <i class="fa-solid fa-graduation-cap"></i> B.Tech AI &amp; DS &middot; RIT Chennai
+                </div>
+            </div>
+        </section>
+
+        <!-- Recruiter Quick-Scan Snapshot Bar -->
+        <section class="highlights-strip" aria-label="Portfolio Highlights">
+            <div class="highlights-grid">
+                <div class="highlight-item reveal">
+                    <span class="highlight-value">10</span>
+                    <span class="highlight-label">End-to-End Projects</span>
+                    <span class="highlight-sub">EDA, BI Dashboards, ML &amp; GenAI</span>
+                </div>
+                <div class="highlight-item reveal">
+                    <span class="highlight-value">3</span>
+                    <span class="highlight-label">Live Interactive Demos</span>
+                    <span class="highlight-sub">Churn ML, PDF RAG &amp; Prompt Studio</span>
+                </div>
+                <div class="highlight-item reveal">
+                    <span class="highlight-value">SQL + BI</span>
+                    <span class="highlight-label">Core Analytics Toolkit</span>
+                    <span class="highlight-sub">Python, Pandas, MySQL, Power BI &amp; Excel</span>
+                </div>
+                <div class="highlight-item reveal">
+                    <span class="highlight-value">CodeVita</span>
+                    <span class="highlight-label">Season 13 Participant</span>
+                    <span class="highlight-sub">Global Competitive Programming</span>
+                </div>
             </div>
         </section>
 
         <!-- About Section -->
         <section id="about" class="about">
             <h2 class="section-title">About Me</h2>
-            <div class="about-container">
+            <p class="section-subtitle">A curious problem-solver bridging analytical rigor with clear, human storytelling.</p>
+
+            <div class="about-container reveal">
                 <div class="about-img">
-                    <img src="profile.jpeg" alt="Akash">
+                    <img src="profile.jpeg" alt="Akash V" loading="lazy">
                 </div>
                 <div class="about-text">
-                    <h3>AI & Data Science Student</h3>
+                    <h3>From Curious Student to Builder of Insightful Systems</h3>
                     <p>
-                        I am a B.Tech Artificial Intelligence and Data Science student at Rajalakshmi Institute of Technology. 
-                        I am passionate about Data Analytics, Artificial Intelligence, and Web Development. My goal is to transform 
-                        data into meaningful insights and grow from a Data Analyst into an AI Engineer.
+                        I am currently pursuing my <strong>B.Tech in Artificial Intelligence and Data Science</strong> at <strong>Rajalakshmi Institute of Technology (RIT), Chennai</strong> (2nd Year, 3rd Semester). What excites me most about data isn't just writing queries or fitting models—it's translating complex patterns into clear answers that real people and teams can act on.
                     </p>
-                    <div class="about-details">
-                        <p><strong>🎓 Degree:</strong> B.Tech AI & Data Science</p>
-                        <p><strong>🏫 College:</strong> Rajalakshmi Institute of Technology</p>
-                        <p><strong>📍 Location:</strong> Tamil Nadu, India</p>
+                    <p>
+                        Alongside analyzing datasets across retail, telecom, healthcare, and mobility, I enjoy building interactive applications with <strong>XGBoost, LangChain, ChromaDB, and the Gemini API</strong>—making AI and analytics approachable through clean web interfaces.
+                    </p>
+
+                    <div class="about-details-grid">
+                        <div class="detail-pill">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <div>
+                                <small>Degree</small>
+                                <strong>B.Tech AI &amp; Data Science (2nd Yr)</strong>
+                            </div>
+                        </div>
+                        <div class="detail-pill">
+                            <i class="fa-solid fa-building-columns"></i>
+                            <div>
+                                <small>Institution</small>
+                                <strong>Rajalakshmi Institute of Technology</strong>
+                            </div>
+                        </div>
+                        <div class="detail-pill">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <small>Location</small>
+                                <strong>Chennai, Tamil Nadu, India</strong>
+                            </div>
+                        </div>
+                        <div class="detail-pill">
+                            <i class="fa-solid fa-bullseye"></i>
+                            <div>
+                                <small>Target Roles</small>
+                                <strong>Data Analyst &amp; AI/ML Intern</strong>
+                            </div>
+                        </div>
                     </div>
+                </div>
+            </div>
+
+            <!-- Education & Human Side Cards -->
+            <div class="about-extras-grid">
+                <div class="info-panel reveal">
+                    <div class="panel-header">
+                        <i class="fa-solid fa-book-open-reader"></i>
+                        <h4>Academic Foundation &amp; Coursework</h4>
+                    </div>
+                    <p>Building strong theoretical fundamentals at RIT Chennai to back practical analytics:</p>
+                    <div class="tags">
+                        <span>DBMS</span>
+                        <span>Statistics &amp; Probability</span>
+                        <span>Data Structures &amp; Algorithms</span>
+                        <span>Object-Oriented Programming</span>
+                        <span>Artificial Intelligence</span>
+                        <span>Calculus</span>
+                    </div>
+                </div>
+
+                <div class="info-panel reveal">
+                    <div class="panel-header">
+                        <i class="fa-solid fa-clapperboard"></i>
+                        <h4>Beyond the Code: Storytelling &amp; Curiosity</h4>
+                    </div>
+                    <p>
+                        Outside coursework and coding, I script and produce educational short-form videos exploring <strong>historical mysteries and scientific events</strong>. That habit of distilling complex topics into crisp narratives directly strengthens how I communicate data insights to stakeholders.
+                    </p>
                 </div>
             </div>
         </section>
 
         <!-- Skills Section -->
         <section id="skills" class="skills">
-            <h2 class="section-title">Skills</h2>
+            <h2 class="section-title">Technical Toolkit</h2>
+            <p class="section-subtitle">Tools and foundations I use daily to clean, explore, model, and ship work.</p>
+
             <div class="skills-grid">
-                <div class="skill-card">
-                    <h3>Programming</h3>
+                <div class="skill-card reveal">
+                    <div class="skill-card-head">
+                        <i class="fa-solid fa-code"></i>
+                        <div>
+                            <h3>Programming &amp; Querying</h3>
+                            <small>Core Languages</small>
+                        </div>
+                    </div>
                     <div class="tags">
-                        <span>Python</span><span>SQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        <span>Python</span><span>SQL</span><span>MySQL</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span>
                     </div>
                 </div>
-                <div class="skill-card">
-                    <h3>Data Analytics</h3>
+
+                <div class="skill-card reveal">
+                    <div class="skill-card-head">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <div>
+                            <h3>Data Analytics &amp; BI</h3>
+                            <small>Exploration &amp; Reporting</small>
+                        </div>
+                    </div>
                     <div class="tags">
-                        <span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>Jupyter</span><span>Excel</span>
+                        <span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>Power BI</span><span>MS Excel (Pivot Tables)</span><span>Google Sheets</span><span>EDA &amp; Data Cleaning</span>
                     </div>
                 </div>
-                <div class="skill-card">
-                    <h3>AI & Machine Learning</h3>
+
+                <div class="skill-card reveal">
+                    <div class="skill-card-head">
+                        <i class="fa-solid fa-microchip"></i>
+                        <div>
+                            <h3>Machine Learning &amp; GenAI</h3>
+                            <small>Predictive &amp; LLM Apps</small>
+                        </div>
+                    </div>
                     <div class="tags">
-                        <span>Prompt Engineering</span><span>Machine Learning</span><span>Deep Learning</span>
+                        <span>Scikit-learn</span><span>XGBoost</span><span>Gemini API</span><span>LangChain</span><span>ChromaDB (RAG)</span><span>Prompt Engineering</span><span>Streamlit</span>
                     </div>
                 </div>
-                <div class="skill-card">
-                    <h3>Tools & Soft Skills</h3>
+
+                <div class="skill-card reveal">
+                    <div class="skill-card-head">
+                        <i class="fa-solid fa-toolbox"></i>
+                        <div>
+                            <h3>Workflow &amp; Soft Skills</h3>
+                            <small>Collaboration &amp; Delivery</small>
+                        </div>
+                    </div>
                     <div class="tags">
-                        <span>Git</span><span>GitHub</span><span>VS Code</span><span>Communication</span><span>Problem Solving</span>
+                        <span>Git</span><span>GitHub &amp; Pages</span><span>Jupyter Notebook</span><span>VS Code</span><span>Google AI Studio</span><span>Data Storytelling</span><span>Problem Solving</span>
                     </div>
                 </div>
             </div>
@@ -118,22 +259,35 @@
 
         <!-- Projects Section -->
         <section id="projects" class="projects">
-            <h2 class="section-title">Projects</h2>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">Filter by track, search by tool (e.g., SQL, Power BI, XGBoost), or open a project brief.</p>
 
-            <!-- Project Category Filter Tabs -->
-            <div class="project-filter-tabs">
-                <button class="filter-tab active" data-category="all">
-                    <i class="fa-solid fa-layer-group"></i> All Projects <span class="tab-count">10</span>
-                </button>
-                <button class="filter-tab" data-category="data-analysis">
-                    <i class="fa-solid fa-chart-pie"></i> Data Analysis <span class="tab-count">7</span>
-                </button>
-                <button class="filter-tab" data-category="ml">
-                    <i class="fa-solid fa-brain"></i> Machine Learning (ML) <span class="tab-count">2</span>
-                </button>
-                <button class="filter-tab" data-category="genai">
-                    <i class="fa-solid fa-wand-magic-sparkles"></i> Pro Prompt AI <span class="tab-count">1</span>
-                </button>
+            <!-- Filter & Search Controls -->
+            <div class="projects-toolbar">
+                <div class="project-filter-tabs" role="tablist" aria-label="Project Categories">
+                    <button type="button" class="filter-tab active" data-category="all" role="tab" aria-selected="true">
+                        <i class="fa-solid fa-layer-group"></i> All Projects <span class="tab-count">10</span>
+                    </button>
+                    <button type="button" class="filter-tab" data-category="data-analysis" role="tab" aria-selected="false">
+                        <i class="fa-solid fa-chart-pie"></i> Data Analysis <span class="tab-count">7</span>
+                    </button>
+                    <button type="button" class="filter-tab" data-category="ml" role="tab" aria-selected="false">
+                        <i class="fa-solid fa-brain"></i> Machine Learning (ML) <span class="tab-count">2</span>
+                    </button>
+                    <button type="button" class="filter-tab" data-category="genai" role="tab" aria-selected="false">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> Pro Prompt AI <span class="tab-count">1</span>
+                    </button>
+                </div>
+
+                <div class="project-search-box">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    <input type="search" id="projectSearchInput" placeholder="Filter by tool or topic (e.g. Power BI, Python, RAG)..." aria-label="Filter projects by keyword">
+                </div>
+            </div>
+
+            <div id="noProjectsMessage" class="no-projects-message hidden" role="status">
+                <i class="fa-regular fa-folder-open"></i>
+                <p>No projects matched your filter. <button type="button" id="resetFiltersBtn" class="inline-reset-btn">Reset filters</button></p>
             </div>
 
             <!-- Data Analysis Projects -->
@@ -141,84 +295,135 @@
                 <div class="category-subtitle">
                     <i class="fa-solid fa-chart-pie"></i>
                     <h3>Data Analysis Projects</h3>
+                    <span class="category-note">EDA, SQL Querying &amp; Business Intelligence</span>
                 </div>
                 <div class="projects-grid">
-                    <div class="project-card">
-                        <h3>Telecom Customer Churn Analysis</h3>
-                        <p>Analyzed telecom customer retention data to identify primary drivers of user attrition. Built an interactive Python data pipeline to isolate high-risk customer segments like short-term contract holders and electronic check users.</p>
-                        <div class="tags">
-                            <span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span><span>Jupyter</span>
+                    <article class="project-card project-featured reveal" data-project-id="walmart-bi">
+                        <div class="card-top-meta">
+                            <span class="badge-featured"><i class="fa-solid fa-star"></i> Recruiter Pick</span>
+                            <span class="badge-domain">Retail BI</span>
                         </div>
-                        <div class="project-actions">
-                            <a href="https://github.com/akakash2597-bit/Customer_churn_Analysis" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> View Repository</a>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <h3>Walmart Sales Analysis (Python &amp; Pandas)</h3>
-                        <p>Data-driven analysis of Walmart sales data using Python and Pandas to discover business insights, identify sales trends, understand customer purchasing behavior, and evaluate profitability across products, categories, cities, and states.</p>
-                        <div class="tags">
-                            <span>Python</span><span>Pandas</span><span>Jupyter</span><span>EDA</span>
-                        </div>
-                        <div class="project-actions">
-                            <a href="https://github.com/akakash2597-bit/Walmart_sales_Analysis" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> View Repository</a>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
-                        <h3>Healthcare Data Analysis</h3>
-                        <p>Evaluated healthcare patient records using Python to discover trends in hospital admissions, chronic disease burdens, hospital stays, and insurance providers. Identified gaps in primary care and their impact on patient outcomes and financial risks.</p>
-                        <div class="tags">
-                            <span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span>
-                        </div>
-                        <div class="project-actions">
-                            <a href="https://github.com/akakash2597-bit/Healthcare_Data_Analysis" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> View Repository</a>
-                        </div>
-                    </div>
-
-                    <div class="project-card">
                         <h3>Walmart Sales Analysis — SQL + Power BI</h3>
-                        <p>Comprehensive SQL and Power BI data analysis project analyzing Walmart sales data using MySQL queries and building an interactive business intelligence dashboard to track sales, profit, and discount performance.</p>
+                        <p>Queried Walmart retail transactions in MySQL and built an interactive Power BI dashboard tracking revenue, profit margins, and discount impact across branches.</p>
+                        <div class="project-highlight-line">
+                            <i class="fa-solid fa-lightbulb"></i> Combines relational SQL aggregation with executive-ready KPI visuals.
+                        </div>
                         <div class="tags">
                             <span>MySQL</span><span>SQL</span><span>Power BI</span><span>Dashboard</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/akakash2597-bit/Walmart-Sales-Analysis" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> View Repository</a>
+                            <a href="https://github.com/akakash2597-bit/Walmart-Sales-Analysis" target="_blank" rel="noopener noreferrer" class="project-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                            <button type="button" class="project-btn-brief" onclick="openProjectBrief('walmart-bi')"><i class="fa-solid fa-file-lines"></i> Case Brief</button>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="project-card">
-                        <h3>Netflix Movies Analysis</h3>
-                        <p>Exploratory Data Analysis (EDA) of Netflix's movie catalog to uncover trends in content growth, regional production, and genre popularity. Visualized movie vs. TV show distribution and maturity ratings to extract strategic content insights.</p>
+                    <article class="project-card reveal" data-project-id="telecom-churn">
+                        <div class="card-top-meta">
+                            <span class="badge-domain">Telecom EDA</span>
+                        </div>
+                        <h3>Telecom Customer Churn Analysis</h3>
+                        <p>Analyzed telecom customer retention data to pinpoint drivers of attrition, isolating high-risk segments such as short-term contract holders and electronic check users.</p>
+                        <div class="project-highlight-line">
+                            <i class="fa-solid fa-lightbulb"></i> Connects contract tenure &amp; billing method directly to churn risk.
+                        </div>
                         <div class="tags">
-                            <span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span><span>Jupyter</span><span>EDA</span>
+                            <span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span><span>Jupyter</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/akakash2597-bit/Netflix-Movies-Analysis" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> View Repository</a>
+                            <a href="https://github.com/akakash2597-bit/Customer_churn_Analysis" target="_blank" rel="noopener noreferrer" class="project-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                            <button type="button" class="project-btn-brief" onclick="openProjectBrief('telecom-churn')"><i class="fa-solid fa-file-lines"></i> Case Brief</button>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="project-card">
-                        <h3>Amazon Sales Data Analysis</h3>
-                        <p>End-to-end e-commerce sales analysis exploring revenue drivers, order trends, and seasonal spikes. Implemented thorough data cleaning and visual exploratory analysis in Python to evaluate product profitability and customer purchasing behavior.</p>
+                    <article class="project-card reveal" data-project-id="walmart-python">
+                        <div class="card-top-meta">
+                            <span class="badge-domain">Retail EDA</span>
+                        </div>
+                        <h3>Walmart Sales Analysis (Python &amp; Pandas)</h3>
+                        <p>Evaluated Walmart sales performance using Python and Pandas to identify seasonal sales trends, customer purchasing behavior, and category profitability across cities and states.</p>
+                        <div class="project-highlight-line">
+                            <i class="fa-solid fa-lightbulb"></i> Multi-dimensional breakdown by city, state, category, and profit.
+                        </div>
+                        <div class="tags">
+                            <span>Python</span><span>Pandas</span><span>Jupyter</span><span>EDA</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/akakash2597-bit/Walmart_sales_Analysis" target="_blank" rel="noopener noreferrer" class="project-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                            <button type="button" class="project-btn-brief" onclick="openProjectBrief('walmart-python')"><i class="fa-solid fa-file-lines"></i> Case Brief</button>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-project-id="healthcare">
+                        <div class="card-top-meta">
+                            <span class="badge-domain">Healthcare EDA</span>
+                        </div>
+                        <h3>Healthcare Data Analysis</h3>
+                        <p>Evaluated patient records in Python to uncover patterns across hospital admissions, chronic conditions, length of stay, billing amounts, and insurance coverage.</p>
+                        <div class="project-highlight-line">
+                            <i class="fa-solid fa-lightbulb"></i> Surfaces operational bottlenecks and primary care cost drivers.
+                        </div>
+                        <div class="tags">
+                            <span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/akakash2597-bit/Healthcare_Data_Analysis" target="_blank" rel="noopener noreferrer" class="project-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                            <button type="button" class="project-btn-brief" onclick="openProjectBrief('healthcare')"><i class="fa-solid fa-file-lines"></i> Case Brief</button>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-project-id="netflix">
+                        <div class="card-top-meta">
+                            <span class="badge-domain">Media &amp; Content</span>
+                        </div>
+                        <h3>Netflix Movies &amp; TV Shows Analysis</h3>
+                        <p>Comprehensive EDA of Netflix's catalog uncovering content growth over time, regional production hubs, genre concentration, and maturity rating distributions.</p>
+                        <div class="project-highlight-line">
+                            <i class="fa-solid fa-lightbulb"></i> Tracks Movies vs. TV Shows shifts across global release years.
+                        </div>
                         <div class="tags">
                             <span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span><span>EDA</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/akakash2597-bit/Amazon-Data-Analysis" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> View Repository</a>
+                            <a href="https://github.com/akakash2597-bit/Netflix-Movies-Analysis" target="_blank" rel="noopener noreferrer" class="project-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                            <button type="button" class="project-btn-brief" onclick="openProjectBrief('netflix')"><i class="fa-solid fa-file-lines"></i> Case Brief</button>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="project-card">
-                        <h3>Uber Trip History Analysis</h3>
-                        <p>Data analysis and engineering pipeline examining Uber trip logs to discover urban mobility patterns, trip purpose distributions, and peak travel hours. Analyzed route distances and ride behavior to generate actionable business recommendations.</p>
+                    <article class="project-card reveal" data-project-id="amazon">
+                        <div class="card-top-meta">
+                            <span class="badge-domain">E-Commerce</span>
+                        </div>
+                        <h3>Amazon Sales Data Analysis</h3>
+                        <p>End-to-end e-commerce analysis cleaning noisy product and sales records in Pandas to evaluate pricing trends, customer rating patterns, and revenue drivers.</p>
+                        <div class="project-highlight-line">
+                            <i class="fa-solid fa-lightbulb"></i> Links discount levels and product ratings to sales volume.
+                        </div>
                         <div class="tags">
-                            <span>Python</span><span>Pandas</span><span>SQL</span><span>EDA</span><span>Data Visualization</span>
+                            <span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span><span>Data Cleaning</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/akakash2597-bit/Uber_Data_Analysis" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> View Repository</a>
+                            <a href="https://github.com/akakash2597-bit/Amazon-Data-Analysis" target="_blank" rel="noopener noreferrer" class="project-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                            <button type="button" class="project-btn-brief" onclick="openProjectBrief('amazon')"><i class="fa-solid fa-file-lines"></i> Case Brief</button>
                         </div>
-                    </div>
+                    </article>
+
+                    <article class="project-card reveal" data-project-id="uber">
+                        <div class="card-top-meta">
+                            <span class="badge-domain">Mobility &amp; Ops</span>
+                        </div>
+                        <h3>Uber Trip History Analysis</h3>
+                        <p>Analyzed Uber trip logs to map urban mobility patterns, peak booking hours, trip categories, and distance distributions—translating ride data into operational recommendations.</p>
+                        <div class="project-highlight-line">
+                            <i class="fa-solid fa-lightbulb"></i> Pinpoints peak demand windows and high-frequency trip purposes.
+                        </div>
+                        <div class="tags">
+                            <span>Python</span><span>Pandas</span><span>SQL</span><span>Matplotlib</span><span>Seaborn</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/akakash2597-bit/Uber_Data_Analysis" target="_blank" rel="noopener noreferrer" class="project-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                            <button type="button" class="project-btn-brief" onclick="openProjectBrief('uber')"><i class="fa-solid fa-file-lines"></i> Case Brief</button>
+                        </div>
+                    </article>
                 </div>
             </div>
 
@@ -227,31 +432,48 @@
                 <div class="category-subtitle">
                     <i class="fa-solid fa-brain"></i>
                     <h3>Machine Learning Projects (ML)</h3>
+                    <span class="category-note">Predictive Modeling &amp; Retrieval-Augmented Generation</span>
                 </div>
                 <div class="projects-grid">
-                    <div class="project-card">
+                    <article class="project-card project-featured reveal" data-project-id="churn-ml">
+                        <div class="card-top-meta">
+                            <span class="badge-featured"><i class="fa-solid fa-bolt"></i> Live ML App</span>
+                            <span class="badge-domain">Classification</span>
+                        </div>
                         <h3>Customer Churn Prediction — ML Pipeline</h3>
-                        <p>An end-to-end machine learning pipeline that predicts customer churn for a telecom provider. Built on the Telco Customer Churn data structure, trains an XGBoost classifier, and serves real-time predictions, per-customer explanations, and feature importance through an interactive Streamlit app.</p>
+                        <p>End-to-end machine learning pipeline built on Telco churn data. Trains an XGBoost classifier and serves real-time churn risk scores, per-customer explanations, and feature importance in an interactive app.</p>
+                        <div class="project-highlight-line">
+                            <i class="fa-solid fa-lightbulb"></i> Turns exploratory churn insights into an actionable retention predictor.
+                        </div>
                         <div class="tags">
                             <span>Python</span><span>XGBoost</span><span>Scikit-learn</span><span>Streamlit</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/akakash2597-bit/Customer-Churn-ML-Pipeline" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> View Repository</a>
-                            <a href="https://akakash2597-bit.github.io/Customer-Churn-ML-Pipeline/" target="_blank" class="project-btn-demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            <a href="https://github.com/akakash2597-bit/Customer-Churn-ML-Pipeline" target="_blank" rel="noopener noreferrer" class="project-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                            <button type="button" class="project-btn-brief" onclick="openProjectBrief('churn-ml')"><i class="fa-solid fa-file-lines"></i> Case Brief</button>
+                            <a href="https://akakash2597-bit.github.io/Customer-Churn-ML-Pipeline/" target="_blank" rel="noopener noreferrer" class="project-btn-demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
                         </div>
-                    </div>
+                    </article>
 
-                    <div class="project-card">
+                    <article class="project-card reveal" data-project-id="rag-qa">
+                        <div class="card-top-meta">
+                            <span class="badge-featured"><i class="fa-solid fa-bolt"></i> Live RAG App</span>
+                            <span class="badge-domain">LLM + Vector DB</span>
+                        </div>
                         <h3>Gemini RAG Document Q&amp;A</h3>
-                        <p>An end-to-end local data analysis assistant that extracts, processes, and fragments text from PDF files. Powered by RAG with Gemini API and ChromaDB to provide accurate, context-aware answers grounded in your documents with exact retrieved snippets.</p>
+                        <p>Document intelligence assistant that extracts, chunks, and indexes PDF text inside ChromaDB, using Gemini API to answer questions grounded strictly in retrieved source snippets.</p>
+                        <div class="project-highlight-line">
+                            <i class="fa-solid fa-lightbulb"></i> Reduces hallucinations by citing exact retrieved PDF passages.
+                        </div>
                         <div class="tags">
                             <span>Python</span><span>Gemini API</span><span>LangChain</span><span>ChromaDB</span><span>Streamlit</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/akakash2597-bit/Local-PDF-RAG-Assistant" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> View Repository</a>
-                            <a href="https://akakash2597-bit.github.io/Local-PDF-RAG-Assistant/" target="_blank" class="project-btn-demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            <a href="https://github.com/akakash2597-bit/Local-PDF-RAG-Assistant" target="_blank" rel="noopener noreferrer" class="project-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                            <button type="button" class="project-btn-brief" onclick="openProjectBrief('rag-qa')"><i class="fa-solid fa-file-lines"></i> Case Brief</button>
+                            <a href="https://akakash2597-bit.github.io/Local-PDF-RAG-Assistant/" target="_blank" rel="noopener noreferrer" class="project-btn-demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
                         </div>
-                    </div>
+                    </article>
                 </div>
             </div>
 
@@ -260,73 +482,96 @@
                 <div class="category-subtitle">
                     <i class="fa-solid fa-wand-magic-sparkles"></i>
                     <h3>Pro Prompt AI &amp; Generative AI</h3>
+                    <span class="category-note">Prompt Engineering &amp; AI Productivity Tools</span>
                 </div>
                 <div class="projects-grid">
-                    <div class="project-card">
+                    <article class="project-card project-featured reveal" data-project-id="pro-prompt">
+                        <div class="card-top-meta">
+                            <span class="badge-featured"><i class="fa-solid fa-bolt"></i> Live GenAI Tool</span>
+                            <span class="badge-domain">Prompt Engineering</span>
+                        </div>
                         <h3>Pro Prompt AI</h3>
-                        <p>An AI tool and prompt engineering workbench designed to transform rough, basic user ideas into precision-engineered instructions, structured blueprints, and multi-tier prompt frameworks for LLMs and image models to achieve consistent, high-quality outputs with zero data storage.</p>
+                        <p>Prompt engineering workbench that transforms rough, everyday ideas into structured, multi-tier instruction blueprints for LLMs and image models—built for repeatable quality with zero data storage.</p>
+                        <div class="project-highlight-line">
+                            <i class="fa-solid fa-lightbulb"></i> Helps non-technical users get consistent AI outputs on the first try.
+                        </div>
                         <div class="tags">
                             <span>Python</span><span>Gemini API</span><span>HTML</span><span>Prompt Engineering</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/akakash2597-bit/Pro_Prompt_AI" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> View Repository</a>
-                            <a href="https://akakash2597-bit.github.io/Pro_Prompt_AI/" target="_blank" class="project-btn-demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                            <a href="https://github.com/akakash2597-bit/Pro_Prompt_AI" target="_blank" rel="noopener noreferrer" class="project-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                            <button type="button" class="project-btn-brief" onclick="openProjectBrief('pro-prompt')"><i class="fa-solid fa-file-lines"></i> Case Brief</button>
+                            <a href="https://akakash2597-bit.github.io/Pro_Prompt_AI/" target="_blank" rel="noopener noreferrer" class="project-btn-demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
                         </div>
-                    </div>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- Achievements Section -->
-        <section id="achievements" class="achievements">
-            <h2 class="section-title">Achievements</h2>
-            <div class="cards-grid">
-                <div class="grid-card">
-                    <i class="fa-solid fa-globe card-icon"></i>
-                    <h3>Portfolio Published</h3>
-                    <p>Created and deployed professional portfolio website hosted on GitHub Pages.</p>
-                </div>
-                <div class="grid-card">
-                    <i class="fa-brands fa-github card-icon"></i>
-                    <h3>GitHub Profile Created</h3>
-                    <p>Started building coding projects and managing version control repositories.</p>
-                </div>
-                <div class="grid-card">
-                    <i class="fa-brands fa-linkedin card-icon"></i>
-                    <h3>LinkedIn Optimized</h3>
-                    <p>Created internship-focused professional profile and continuous learning network.</p>
-                </div>
-                <div class="grid-card">
-                    <i class="fa-solid fa-file-code card-icon"></i>
-                    <h3>Resume Created</h3>
-                    <p>Built an ATS-friendly developer resume highlighting AI and Data projects.</p>
-                </div>
-            </div>
-        </section>
+        <!-- Credentials, Training & Achievements Section -->
+        <section id="credentials" class="achievements">
+            <h2 class="section-title">Training, Certifications &amp; Milestones</h2>
+            <p class="section-subtitle">Verified hands-on training, competitive programming, and communication workshops.</p>
 
-        <!-- Current Goals Section -->
-        <section id="goals" class="goals">
-            <h2 class="section-title">Current Goals</h2>
             <div class="cards-grid">
-                <div class="grid-card">
-                    <i class="fa-solid fa-chart-line card-icon"></i>
-                    <h3>Build Data Analysis Projects</h3>
-                    <p>Create 5+ real-world exploratory data analytics projects.</p>
+                <div class="grid-card reveal">
+                    <i class="fa-solid fa-trophy card-icon"></i>
+                    <h3>TCS CodeVita Season 13</h3>
+                    <p>Competed in Tata Consultancy Services' global algorithmic programming contest, applying DSA and time-bounded problem solving.</p>
                 </div>
-                <div class="grid-card">
+                <div class="grid-card reveal">
                     <i class="fa-brands fa-python card-icon"></i>
-                    <h3>Master Python Data Analysis</h3>
-                    <p>Deepen expertise in Pandas, NumPy, and data processing workflows.</p>
+                    <h3>Python for Data Science</h3>
+                    <p>Completed practical training covering Pandas DataFrames, data cleaning pipelines, and statistical visualizations with Seaborn.</p>
                 </div>
-                <div class="grid-card">
-                    <i class="fa-solid fa-brain card-icon"></i>
-                    <h3>Learn Machine Learning</h3>
-                    <p>Build AI-based predictive applications and machine learning models.</p>
+                <div class="grid-card reveal">
+                    <i class="fa-solid fa-database card-icon"></i>
+                    <h3>Data Analysis, SQL &amp; Excel</h3>
+                    <p>Trained in relational SQL querying, database interaction, and MS Excel analytics (Pivot Tables, Data Validation, Conditional Formatting).</p>
                 </div>
-                <div class="grid-card">
+                <div class="grid-card reveal">
+                    <i class="fa-solid fa-wand-magic-sparkles card-icon"></i>
+                    <h3>Be10X AI &amp; Automation Workshop</h3>
+                    <p>Hands-on workshop focused on applied AI tools, structured prompt engineering, and automating analytical workflows.</p>
+                </div>
+                <div class="grid-card reveal">
+                    <i class="fa-brands fa-git-alt card-icon"></i>
+                    <h3>Version Control &amp; GitHub</h3>
+                    <p>Repository management, branching workflows, and static web deployment using Git and GitHub Pages.</p>
+                </div>
+                <div class="grid-card reveal">
+                    <i class="fa-solid fa-comments card-icon"></i>
+                    <h3>Communication &amp; Mentorship</h3>
+                    <p>Completed Team Everest Bridge Program &amp; First Penguin Classes focused on professional communication and structured decision-making.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Current Focus & Roadmap Section -->
+        <section id="goals" class="goals">
+            <h2 class="section-title">Current Focus &amp; Internship Readiness</h2>
+            <p class="section-subtitle">What I'm actively sharpening right now to deliver value on day one of an internship.</p>
+
+            <div class="cards-grid">
+                <div class="grid-card reveal">
+                    <i class="fa-solid fa-chart-area card-icon"></i>
+                    <h3>Business-First BI Dashboards</h3>
+                    <p>Designing executive-ready Power BI &amp; SQL reporting suites focused on KPI clarity rather than raw charts.</p>
+                </div>
+                <div class="grid-card reveal">
+                    <i class="fa-solid fa-sliders card-icon"></i>
+                    <h3>Statistical &amp; Predictive Rigor</h3>
+                    <p>Deepening feature engineering, hypothesis testing, and model evaluation metrics (ROC-AUC, precision-recall).</p>
+                </div>
+                <div class="grid-card reveal">
+                    <i class="fa-solid fa-robot card-icon"></i>
+                    <h3>Applied RAG &amp; AI Workflows</h3>
+                    <p>Building reliable LLM assistants with grounded retrieval, prompt evaluation, and clean user interfaces.</p>
+                </div>
+                <div class="grid-card reveal">
                     <i class="fa-solid fa-briefcase card-icon"></i>
-                    <h3>Get Internship Experience</h3>
-                    <p>Work on real-world industry projects as a Data Analyst or AI intern.</p>
+                    <h3>Data Analyst / AI Internship</h3>
+                    <p>Ready to contribute to real-world data cleaning, dashboarding, and ML prototyping in a collaborative team.</p>
                 </div>
             </div>
         </section>
@@ -334,17 +579,17 @@
         <!-- Resume Section -->
         <section id="resume" class="resume">
             <h2 class="section-title">Resume</h2>
-            <div class="resume-card">
+            <div class="resume-card reveal">
                 <i class="fa-solid fa-file-pdf resume-icon"></i>
-                <h3>Download My Resume</h3>
-                <p>Updated regularly as I complete new projects and certifications.</p>
-                
+                <h3>Akash V &mdash; ATS-Friendly Resume</h3>
+                <p>Includes full academic details, technical stack, certifications, and project summaries in a clean one-page PDF.</p>
+
                 <div class="resume-actions">
-                    <button onclick="openResumeModal()" class="btn btn-primary">
-                        <i class="fa-solid fa-eye"></i> View Resume
+                    <button type="button" onclick="openResumeModal()" class="btn btn-primary">
+                        <i class="fa-solid fa-eye"></i> Preview Resume
                     </button>
-                    <a href="resume.pdf" download="Akash_Resume.pdf" class="btn btn-secondary">
-                        <i class="fa-solid fa-download"></i> Download Resume
+                    <a href="resume.pdf" download="Akash_V_Resume.pdf" class="btn btn-secondary">
+                        <i class="fa-solid fa-download"></i> Download PDF
                     </a>
                 </div>
             </div>
@@ -352,70 +597,137 @@
 
         <!-- Contact Section -->
         <section id="contact" class="contact">
-            <h2 class="section-title">Contact Me</h2>
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="section-subtitle">Looking for a curious, dependable Data Analyst or AI intern? I'd love to chat.</p>
+
             <div class="contact-container">
-                <div class="contact-card">
-                    <h3>Let's Connect</h3>
-                    <p><i class="fa-solid fa-envelope"></i> <a href="mailto:akakash2597@gmail.com">akakash2597@gmail.com</a></p>
-                    <p><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/ak-akash-085b513a1" target="_blank">LinkedIn</a></p>
-                    <p><i class="fa-brands fa-github"></i> <a href="https://github.com/akakash2597-bit" target="_blank">GitHub</a></p>
-                    <p><i class="fa-solid fa-location-dot"></i> Tamil Nadu, India</p>
+                <div class="contact-card reveal">
+                    <h3>Direct Channels</h3>
+                    <p class="contact-intro">Whether it's an internship opportunity, project collaboration, or feedback on my work, feel free to reach out directly.</p>
+
+                    <div class="contact-links-list">
+                        <div class="contact-row">
+                            <i class="fa-solid fa-envelope"></i>
+                            <a href="mailto:akakash2597@gmail.com">akakash2597@gmail.com</a>
+                            <button type="button" class="copy-mini-btn" id="copyEmailContact" data-email="akakash2597@gmail.com" aria-label="Copy email address">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+                        <div class="contact-row">
+                            <i class="fa-brands fa-linkedin"></i>
+                            <a href="https://www.linkedin.com/in/ak-akash-085b513a1" target="_blank" rel="noopener noreferrer">linkedin.com/in/ak-akash-085b513a1</a>
+                        </div>
+                        <div class="contact-row">
+                            <i class="fa-brands fa-github"></i>
+                            <a href="https://github.com/akakash2597-bit" target="_blank" rel="noopener noreferrer">github.com/akakash2597-bit</a>
+                        </div>
+                        <div class="contact-row">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Chennai, Tamil Nadu, India (Open to Remote / On-site)</span>
+                        </div>
+                    </div>
                 </div>
 
-                <div class="contact-form-card">
-                    <!-- Replace YOUR_FORMSPREE_ID with your Formspree ID to receive emails directly in Gmail -->
-                    <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" id="contactForm">
+                <div class="contact-form-card reveal">
+                    <!-- Replace YOUR_FORMSPREE_ID with your real Formspree endpoint ID when ready -->
+                    <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" id="contactForm" novalidate>
                         <div class="form-group">
-                            <label for="name">Your name</label>
-                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="e.g., Priya from Analytics Team" required>
                         </div>
                         <div class="form-group">
-                            <label for="email">Your email</label>
-                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="you@company.com" required>
                         </div>
                         <div class="form-group">
                             <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="4" placeholder="Type your message here..." required></textarea>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell me about the role, project, or question..." required></textarea>
                         </div>
-                        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+                        <button type="submit" class="btn btn-primary btn-full"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+                        <div id="formFeedback" class="form-feedback hidden" role="status" aria-live="polite"></div>
                     </form>
                 </div>
             </div>
         </section>
     </main>
 
+    <!-- Back to Top Button -->
+    <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top" title="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
     <!-- Floating Theme Switcher Button -->
     <div class="theme-switcher">
-        <button id="themeToggleBtn" aria-label="Select Theme" onclick="toggleThemeMenu()">
+        <button type="button" id="themeToggleBtn" aria-label="Select Color Theme" onclick="toggleThemeMenu()">
             <i class="fa-solid fa-palette"></i>
         </button>
         <div id="themeMenu" class="theme-menu">
-            <button onclick="setTheme('default')"><span class="color-dot default"></span> Cyan Dark</button>
-            <button onclick="setTheme('purple')"><span class="color-dot purple"></span> Purple Glow</button>
-            <button onclick="setTheme('emerald')"><span class="color-dot emerald"></span> Emerald AI</button>
+            <button type="button" onclick="setTheme('default')"><span class="color-dot default"></span> Cyan Dark</button>
+            <button type="button" onclick="setTheme('purple')"><span class="color-dot purple"></span> Purple Glow</button>
+            <button type="button" onclick="setTheme('emerald')"><span class="color-dot emerald"></span> Emerald AI</button>
         </div>
     </div>
 
     <!-- Resume Viewer Modal -->
-    <div id="resumeModal" class="modal">
+    <div id="resumeModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
         <div class="modal-content">
             <div class="modal-header">
-                <h3>Resume Preview</h3>
-                <span class="close-btn" onclick="closeResumeModal()">&times;</span>
+                <h3 id="resumeModalTitle">Resume Preview &mdash; Akash V</h3>
+                <button type="button" class="close-btn" onclick="closeResumeModal()" aria-label="Close resume preview">&times;</button>
             </div>
             <div class="modal-body">
-                <iframe id="resumeViewer" src="resume.pdf"></iframe>
+                <iframe id="resumeViewer" title="Akash V Resume PDF Preview" src="resume.pdf"></iframe>
             </div>
             <div class="modal-footer">
-                <a href="resume.pdf" download="Akash_Resume.pdf" class="btn btn-primary"><i class="fa-solid fa-download"></i> Download PDF</a>
-                <button onclick="closeResumeModal()" class="btn btn-secondary">Close</button>
+                <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-solid fa-up-right-from-square"></i> Open in New Tab</a>
+                <a href="resume.pdf" download="Akash_V_Resume.pdf" class="btn btn-primary"><i class="fa-solid fa-download"></i> Download PDF</a>
+                <button type="button" onclick="closeResumeModal()" class="btn btn-secondary">Close</button>
             </div>
         </div>
     </div>
 
+    <!-- Project Case Brief Modal -->
+    <div id="projectBriefModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="briefModalTitle">
+        <div class="modal-content brief-modal-content">
+            <div class="modal-header">
+                <div>
+                    <span id="briefModalBadge" class="brief-category-badge">Project Brief</span>
+                    <h3 id="briefModalTitle">Project Title</h3>
+                </div>
+                <button type="button" class="close-btn" onclick="closeProjectBrief()" aria-label="Close project brief">&times;</button>
+            </div>
+            <div class="brief-modal-body">
+                <div class="brief-section">
+                    <h4><i class="fa-solid fa-crosshairs"></i> Problem &amp; Objective</h4>
+                    <p id="briefObjective"></p>
+                </div>
+                <div class="brief-section">
+                    <h4><i class="fa-solid fa-gears"></i> Analytical Approach</h4>
+                    <p id="briefApproach"></p>
+                </div>
+                <div class="brief-section">
+                    <h4><i class="fa-solid fa-chart-simple"></i> Key Takeaways &amp; Value</h4>
+                    <ul id="briefTakeaways"></ul>
+                </div>
+                <div class="brief-section">
+                    <h4><i class="fa-solid fa-layer-group"></i> Tech Stack</h4>
+                    <div id="briefTags" class="tags"></div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a id="briefRepoLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i class="fa-brands fa-github"></i> View GitHub Repo</a>
+                <a id="briefDemoLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary hidden"><i class="fa-solid fa-arrow-up-right-from-square"></i> Launch Live Demo</a>
+                <button type="button" onclick="closeProjectBrief()" class="btn btn-outline">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toastNotification" class="toast" role="status" aria-live="polite"></div>
+
     <footer>
-        <p>Designed & Developed by Akash</p>
-        <p>© 2026 Akash. All Rights Reserved.</p>
+        <p>Built with care by <span>Akash V</span> &middot; Chennai, India</p>
+        <p class="footer-sub">&copy; 2026 Akash V. Crafted with HTML, CSS &amp; Vanilla JavaScript.</p>
     </footer>
 
     <script src="script.js"></script>
